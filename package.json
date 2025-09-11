@@ -1,0 +1,36 @@
+{
+  "name": "ejercicio3-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "validator": "^13.12.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.2.0",
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidgga8642/mi-api-posts-practica2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davidgga8642/mi-api-posts-practica2/issues"
+  },
+  "homepage": "https://github.com/davidgga8642/mi-api-posts-practica2#readme",
+  "description": ""
+}
